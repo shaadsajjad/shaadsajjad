@@ -7,7 +7,7 @@ Building production-ready Android & iOS applications · Open-source enthusiast
 
 ---
 
-I'm a Jr. Software Engineer at **InvalidCo** in Dhaka. I'm the sole developer of **Shiftick**, a live attendance app, and I work on three more production Flutter apps used by real businesses.
+I'm a Flutter developer in Dhaka with 1+ year of professional experience building, releasing and maintaining Android and iOS apps. At **InvalidCo** I was the main developer of **Shiftick**, a live attendance app, and worked on three more production Flutter apps.
 
 ### How I build
 
@@ -21,7 +21,7 @@ I'm a Jr. Software Engineer at **InvalidCo** in Dhaka. I'm the sole developer of
 ## Featured Projects
 
 ### Shiftick: Attendance & Work-Time Tracker
-[Google Play](https://play.google.com/store/apps/details?id=com.invalidco.officehour.office_hour&hl=en) · Flutter · PocketBase · Solo build
+[Google Play](https://play.google.com/store/apps/details?id=com.invalidco.officehour.office_hour&hl=en) · [shiftick.com](https://shiftick.com/) · Flutter · PocketBase · Firebase · Main developer
 
 <p>
   <img src="https://shaadsajjad.vercel.app/assets/shiftick-1.webp" width="200" alt="Weekly roster" />
@@ -29,11 +29,13 @@ I'm a Jr. Software Engineer at **InvalidCo** in Dhaka. I'm the sole developer of
   <img src="https://shaadsajjad.vercel.app/assets/shiftick-3.webp" width="200" alt="Assign employees to shifts" />
 </p>
 
-I designed and built the whole app, from the architecture, UI and backend structure through to the Play Store release.
+I built most of the app across mobile and web, kept it running after launch, and built its website (Astro, Tailwind CSS, TypeScript).
 
-- **Shift-setup onboarding:** a multi-step flow that turns an owner's working hours into rules
-- **Roster & scheduling:** per-employee weekly schedules, day-off handling, automatic shift-time resolution
-- **Team management:** role-based access and shift assignment
+- **Attendance:** QR-code check-in and check-out, with late and early reasons
+- **Scheduling:** multiple shifts and outlets, weekly rosters, day-off and leave requests
+- **Push notifications:** Firebase Cloud Messaging on Android and iOS, including alerts to managers
+- **Access & subscriptions:** email-verified sign-up, role-based access control, RevenueCat
+- **Analytics:** weekly timing charts, punctuality and reliability pages, PDF reports
 
 **Architecture:** feature-first clean architecture · BLoC/Cubit · PocketBase backend with server-side hooks · go_router · EasyLocalization for multiple languages
 
@@ -48,10 +50,11 @@ Live on Sunmi POS devices · Flutter · BLoC/Cubit · Clean Architecture
   <img src="https://shaadsajjad.vercel.app/assets/epifin-2.webp" width="420" alt="Split payment screen" />
 </p>
 
-- **Split payments:** one order settled across multiple payment methods
-- **Reactive discount engine:** totals recalculate as items and discounts change
-- **Order caching + background refresh** keep the counter fast on slow networks
-- **Receipt printing** on Sunmi hardware
+- **Full order flow over REST APIs:** login, menu with variations and add-ons, cart, checkout and orders
+- **Payments & discounts:** split payments, plus item-wise and order discounts that recalculate totals live
+- **Sunmi hardware:** customer, kitchen, ice-cream and Wi-Fi QR receipts, and a customer-facing display showing the live cart
+- **Reports & stock:** date-range sales reports and stock management
+- **Local caching + background refresh** keep the counter fast on slow networks
 
 **Architecture:** domain layer for pricing and discount rules, separate from the UI · Cubits per order flow · a cached repository layer
 
@@ -64,7 +67,7 @@ Live on Sunmi POS devices · Flutter · BLoC/Cubit · Clean Architecture
   <img src="https://shaadsajjad.vercel.app/assets/appuly-3.webp" width="180" alt="Background customization" />
 </p>
 
-Puts app screenshots in realistic device frames for store listings. I built device-frame selection, background customization and the export flow.
+Puts app screenshots in realistic device frames for store listings. I added device frames and templates, shadow, border-radius and color controls, frame-only export and RevenueCat subscriptions, and fixed a glitch when saving mockups.
 
 ### Ansal: Black & White Photos
 [Google Play](https://play.google.com/store/apps/details?id=com.invalidco.bnw_gallery&hl=en) · [App Store](https://apps.apple.com/tn/app/black-and-white-filter-ansal/id1609664136)
@@ -75,7 +78,7 @@ Puts app screenshots in realistic device frames for store listings. I built devi
   <img src="https://shaadsajjad.vercel.app/assets/ansal-3.webp" width="180" alt="Filter previews" />
 </p>
 
-Vintage, B&W and disposable-camera filters. I built album- and image-level filter previews and refined the filter UI.
+Vintage, B&W and disposable-camera filters. I built the filter editor slider, texture effects, the onboarding page and remembering the selected filter, and fixed photo permission issues.
 
 ---
 
@@ -83,23 +86,26 @@ Vintage, B&W and disposable-camera filters. I built album- and image-level filte
 
 | Area | Tools |
 | --- | --- |
-| **Languages** | Dart, C++, C, JavaScript, SQL |
+| **Languages** | Dart, C++, C, JavaScript, TypeScript, SQL |
 | **Flutter** | Flutter (Android, iOS, Web), Material & Cupertino, animations |
-| **State & Architecture** | BLoC/Cubit, Clean Architecture, feature-first structure |
+| **State & Architecture** | BLoC/Cubit, Riverpod, Clean Architecture, GetIt |
 | **Navigation & i18n** | go_router, EasyLocalization |
-| **Backend & Data** | PocketBase, Firebase (FCM, Auth), REST APIs, MySQL |
-| **Shipping** | Google Play & App Store releases, flavors, in-app purchases |
+| **Backend & Data** | PocketBase, Firebase Cloud Messaging, REST APIs, MySQL |
+| **Shipping** | Google Play & App Store releases, flavors, RevenueCat, GitHub Actions |
+| **Web & Analytics** | Astro, Tailwind CSS, Mixpanel, Google Analytics |
 | **Foundations** | Data Structures & Algorithms, OOP |
 
 ---
 
 ## Experience
 
-**Jr. Software Engineer (Flutter): InvalidCo** · *Oct 2025 – Present · Dhaka*
-- Sole developer of Shiftick, from the first commit to production
-- Team member on Epifin POS, Appuly and Ansal: features, UI, state management, APIs, bug fixing
+**Flutter Developer (Jr. Software Engineer): InvalidCo** · *Oct 2025 – Nov 2026 · Dhaka*
+- Main developer of Shiftick across mobile, web and release
+- Developer on Epifin POS, Appuly and Ansal: features, UI, API integration, bug fixing, pull requests and code review
 
-**Education:** BSc in Computer Science & Engineering, International Islamic University Chittagong (2021–2024)
+**Education:** BSc in Computer Science & Engineering, International Islamic University Chittagong (2021–2024) · CGPA 3.39 / 4.00
+
+**Certification:** Flutter for Native Android and iOS App Development, Udemy
 
 ---
 
